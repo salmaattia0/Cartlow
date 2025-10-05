@@ -15,9 +15,8 @@ public class BaseTest {
         driver.manage().window().maximize();
         driver.get(PropertiesReader.getProperty("url"));
     }
-
-//    @AfterMethod
-//    public void tearDown() {
-//        driver.quit();
-//    }
+    @AfterMethod
+    public void tearDown() {
+        driver.quit();
+    }
 }

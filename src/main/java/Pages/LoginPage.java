@@ -42,10 +42,10 @@ public class LoginPage {
 
     public void enterPassword(String Password) {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        WebElement emailInput = wait.until(
+        WebElement passwordInput = wait.until(
                 ExpectedConditions.visibilityOfElementLocated(passwordField)
         );
-        emailInput.sendKeys(Password);
+        passwordInput.sendKeys(Password);
     }
     public void clickSignInButton() {
         driver.findElement(signInButton).click();

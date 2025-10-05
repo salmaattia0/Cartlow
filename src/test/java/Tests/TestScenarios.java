@@ -37,5 +37,10 @@ public class TestScenarios extends BaseTest{
 
         CheckOutPage checkOutPage = new CheckOutPage(driver);
         checkOutPage.checkOut();
+        checkOutPage.SelectOneState("Abu Dhabi");
+        checkOutPage.SelectOneCity("Abu Al Abyad");
+        checkOutPage.enterAddress("Cairo, Egypt");
+        checkOutPage.clickSave();
+        checkOutPage.isPhoneErrorDisplayed();
     }
 }
