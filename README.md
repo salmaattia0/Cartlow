@@ -1,7 +1,6 @@
 # Cartlow Test Automation Task
 
-## Website Under Test
-[Cartlow UAE](https://cartlow.com/uae/en)
+## Website Under Test [Cartlow UAE](https://cartlow.com/uae/en
 
 ---
 
@@ -49,7 +48,7 @@
 1. Make sure **Java 18+** and **Maven** are installed.  
 2. Clone the repository:  
 ```
-git clone https://github.com/salmaattia0/SauceDemo.git
+git clone https://github.com/salmaattia0/Cartlow.git
 ```
 3. Navigate to the project directory and install dependencies:  
 ```
