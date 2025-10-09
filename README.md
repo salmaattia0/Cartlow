@@ -3,6 +3,8 @@
 ## Website Under Test
 [Cartlow UAE](https://cartlow.com/uae/en)
 
+---
+
 ## Test Case Modules
 - Login  
 - Homepage  
@@ -13,11 +15,15 @@
 - Account  
 - Checkout  
 
+---
+
 ## Automation Approach
 - **Tool:** Selenium WebDriver  
 - **Design Pattern:** Page Object Model (POM)  
-- **Language:** Python / Java (اختاري اللغة اللي استخدمتيها)  
-- **Browser:** Chrome / Firefox (حسب اللي اتعمل)  
+- **Language:** Java
+- **Browser:** Firefox  
+
+---
 
 ## Test Scenario Steps
 1. Login with the created account.  
@@ -37,4 +43,25 @@
 10. Remove the laptop.  
 11. Proceed to checkout.  
 
-## Project Structure (Example)
+---
+
+## Project Setup
+1. Make sure **Java 18+** and **Maven** are installed.  
+2. Clone the repository:  
+```
+git clone https://github.com/salmaattia0/SauceDemo.git
+```
+3. Navigate to the project directory and install dependencies:  
+```
+mvn install
+```
+---
+
+## Running Tests
+To execute all test scenarios:
+```
+mvn test
+```
+---
+
+## Project Structure 
