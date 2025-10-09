@@ -83,7 +83,6 @@ This project follows a **data-driven testing (DDT)** approach, separating test l
 - **`Data.properties`** – stores configuration and environment details such as:
   - Base URL
   - Valid user credentials
-  - Browser type (Firefox)
 
 ---
 
