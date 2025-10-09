@@ -1,6 +1,6 @@
 # Cartlow Test Automation Task
 
-## Website Under Test [Cartlow UAE](https://cartlow.com/uae/en)
+## Website Under Test: [Cartlow UAE](https://cartlow.com/uae/en)
 
 ---
 
