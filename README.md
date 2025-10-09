@@ -64,26 +64,21 @@ mvn test
 ---
 
 ## Project Structure 
-## Project Structure
-Cartlow
-├── src
-│   ├── main
-│   │   ├── java
-│   │   │   ├── Pages
-│   │   │   │   ├── CartPage.java
-│   │   │   │   ├── CheckOutPage.java
-│   │   │   │   ├── HomePage.java
-│   │   │   │   └── LoginPage.java
-│   │   │   └── utils
-│   │   │       └── PropertiesReader.java
-│   │   └── resources
-│   │       └── Data.properties
-│   └── test
-│       └── java
-│           └── Tests
-│               ├── BaseTest.java
-│               └── TestScenarios.java
-├── target
-├── .gitignore
-└── pom.xml
+**Cartlow/**
+- **.idea/** → IntelliJ IDEA project configuration files  
+- **.mvn/** → Maven wrapper files  
+- **src/**
+  - **main/**
+    - **java/**
+      - **Pages/** → Page Object Model (POM) classes representing different web pages  
+      - **utils/** → Utility classes for reading files (e.g., test data, configurations)  
+    - **resources/** → Test data files (Properties) used for Data-Driven Testing (DDT)  
+  - **test/**
+    - **java/**
+      - **Tests/** → Contains Test class containing the complete end-to-end scenario (Login → Browse → Cart → Checkout)
+- **target/** → Maven build output directory  
+- **.gitignore** → Git ignore rules  
+- **pom.xml** → Maven project configuration file (dependencies, build setup)
+
+---
 
