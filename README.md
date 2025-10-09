@@ -2,25 +2,21 @@
 
 ## Website Under Test: [Cartlow UAE](https://cartlow.com/uae/en)
 
+## Automation Approach
+- **Tool:** Selenium WebDriver  
+- **Design Pattern:** Page Object Model (POM)  
+- **Language:** Java
+- **Browser:** Firefox
+
 ---
 
 ## Test Case Modules
 - Login  
 - Homepage  
-- Change Country  
-- Change Language  
 - Search  
 - Cart  
 - Account  
 - Checkout  
-
----
-
-## Automation Approach
-- **Tool:** Selenium WebDriver  
-- **Design Pattern:** Page Object Model (POM)  
-- **Language:** Java
-- **Browser:** Firefox  
 
 ---
 
@@ -75,10 +71,29 @@ mvn test
     - **resources/** → Test data files (Properties) used for Data-Driven Testing (DDT)  
   - **test/**
     - **java/**
-      - **Tests/** → Contains Test class containing the complete end-to-end scenario (Login → Browse → Cart → Checkout)
+      - **Tests/** → Test class containing the complete end-to-end scenario (Login → Browse → Cart → Checkout)
 - **target/** → Maven build output directory  
 - **.gitignore** → Git ignore rules  
 - **pom.xml** → Maven project configuration file (dependencies, build setup)
+
+---
+
+## Test Data Management
+This project follows a **data-driven testing (DDT)** approach, separating test logic from test data for better scalability and maintainability.
+- **`Data.properties`** – stores configuration and environment details such as:
+  - Base URL
+  - Valid user credentials
+  - Browser type (Firefox)
+
+---
+
+## Test Base
+The **BaseTest.java** class is responsible for setting up and tearing down the WebDriver before and after each test case.  
+
+### Key Responsibilities:
+- Initializes the **Firefox WebDriver**.
+- Maximizes the browser window and navigates to the ParaBank URL.
+- Ensures that the browser is closed after each test to avoid resource leaks.
 
 ---
 
