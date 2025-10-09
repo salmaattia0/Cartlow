@@ -1,0 +1,40 @@
+# Cartlow Test Automation Task
+
+## Website Under Test
+[Cartlow UAE](https://cartlow.com/uae/en)
+
+## Test Case Modules
+- Login  
+- Homepage  
+- Change Country  
+- Change Language  
+- Search  
+- Cart  
+- Account  
+- Checkout  
+
+## Automation Approach
+- **Tool:** Selenium WebDriver  
+- **Design Pattern:** Page Object Model (POM)  
+- **Language:** Python / Java (اختاري اللغة اللي استخدمتيها)  
+- **Browser:** Chrome / Firefox (حسب اللي اتعمل)  
+
+## Test Scenario Steps
+1. Login with the created account.  
+2. Open the homepage.  
+3. Click on the **Laptops** tab.  
+4. Select the item:  
+   - Dell Latitude 7490 Intel Core i7-8650U 14" FHD Display, 16GB RAM, 512GB SSD, Windows 10 Pro  
+5. Add **1 item** to the cart.  
+6. Go to the **Smartwatches** tab.  
+7. Select the item:  
+   - Apple Watch Series 6 (40mm, GPS + Cellular) Gold Aluminum Case with Pink Sand Sport Band  
+   - Connectivity: GPS and Cellular  
+   - Color: Silver  
+   - Size: 44mm  
+8. Add **2 items** to the cart.  
+9. Open the cart → **View cart**.  
+10. Remove the laptop.  
+11. Proceed to checkout.  
+
+## Project Structure (Example)
