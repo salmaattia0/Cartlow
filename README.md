@@ -64,3 +64,26 @@ mvn test
 ---
 
 ## Project Structure 
+## Project Structure
+Cartlow
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   ├── Pages
+│   │   │   │   ├── CartPage.java
+│   │   │   │   ├── CheckOutPage.java
+│   │   │   │   ├── HomePage.java
+│   │   │   │   └── LoginPage.java
+│   │   │   └── utils
+│   │   │       └── PropertiesReader.java
+│   │   └── resources
+│   │       └── Data.properties
+│   └── test
+│       └── java
+│           └── Tests
+│               ├── BaseTest.java
+│               └── TestScenarios.java
+├── target
+├── .gitignore
+└── pom.xml
+
